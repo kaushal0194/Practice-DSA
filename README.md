@@ -88,6 +88,7 @@
 | [0011-container-with-most-water](https://github.com/kaushal0194/Practice-DSA/tree/master/0011-container-with-most-water) |
 | [0033-search-in-rotated-sorted-array](https://github.com/kaushal0194/Practice-DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kaushal0194/Practice-DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0039-combination-sum](https://github.com/kaushal0194/Practice-DSA/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/kaushal0194/Practice-DSA/tree/master/0046-permutations) |
 | [0074-search-a-2d-matrix](https://github.com/kaushal0194/Practice-DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/kaushal0194/Practice-DSA/tree/master/0075-sort-colors) |
@@ -210,6 +211,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/kaushal0194/Practice-DSA/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/kaushal0194/Practice-DSA/tree/master/0046-permutations) |
 ## Greedy
 |  |
