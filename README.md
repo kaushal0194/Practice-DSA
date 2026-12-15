@@ -90,6 +90,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kaushal0194/Practice-DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/kaushal0194/Practice-DSA/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/kaushal0194/Practice-DSA/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/kaushal0194/Practice-DSA/tree/master/0051-n-queens) |
 | [0074-search-a-2d-matrix](https://github.com/kaushal0194/Practice-DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/kaushal0194/Practice-DSA/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/kaushal0194/Practice-DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -213,6 +214,7 @@
 | ------- |
 | [0039-combination-sum](https://github.com/kaushal0194/Practice-DSA/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/kaushal0194/Practice-DSA/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/kaushal0194/Practice-DSA/tree/master/0051-n-queens) |
 ## Greedy
 |  |
 | ------- |
@@ -242,4 +244,8 @@
 | [0231-power-of-two](https://github.com/kaushal0194/Practice-DSA/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/kaushal0194/Practice-DSA/tree/master/0342-power-of-four) |
 | [0779-k-th-symbol-in-grammar](https://github.com/kaushal0194/Practice-DSA/tree/master/0779-k-th-symbol-in-grammar) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/kaushal0194/Practice-DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
